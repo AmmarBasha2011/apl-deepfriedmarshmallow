@@ -1,0 +1,20 @@
+{
+  "name": "deepfriedmarshmallow",
+  "package": "DeepFriedMarshmallow",
+  "version": "1.0.0",
+  "title": "مكتبة deepfriedmarshmallow — مكتبة deepfriedmarshmallow للغة APL للغة APL",
+  "description": "مكتبة deepfriedmarshmallow للغة APL. كلمات عربية للغة APL تلف حزمة deepfriedmarshmallow.",
+  "entry": "deepfriedmarshmallow_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "DeepFriedMarshmallow"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deepfriedmarshmallow"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deepfriedmarshmallow"
+}
